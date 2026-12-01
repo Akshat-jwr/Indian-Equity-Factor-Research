@@ -1,0 +1,6 @@
+factor,Q1_ann_ret_pct,Q2_ann_ret_pct,Q3_ann_ret_pct,Q4_ann_ret_pct,Q5_ann_ret_pct,Q5_Q1_mean_monthly_pct,Q5_Q1_ann_spread_pct,Q5_Q1_nw_t,Q5_Q1_nw_p,monotonicity_spearman,adjacent_step_wins,n_months,is_tradable_long_short,bh_q_value
+mom_12_1,19.96,26.26,38.22,42.99,46.53,1.715,26.57,2.842,0.0045,1.0,4,42,False,0.0225
+rev_1m,37.22,34.95,31.39,34.53,33.33,-0.212,-3.89,-0.539,0.5898,-0.7,1,42,False,0.5898
+low_vol_60d,38.01,36.25,40.61,31.23,25.4,-0.956,-12.6,-1.652,0.0985,-0.7,1,42,False,0.24625
+amihud_60d,31.16,32.52,34.15,37.16,36.21,0.341,5.05,0.717,0.4733,0.9,3,42,False,0.5898
+turnover_surprise,28.96,34.95,33.41,36.66,37.47,0.539,8.51,1.366,0.1718,0.9,3,42,False,0.286333

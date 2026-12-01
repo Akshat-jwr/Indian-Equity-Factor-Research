@@ -1,0 +1,11 @@
+factor,winsor_method,mean_rank_ic,nw_t_stat,nw_p_value,n_months
+mom_12_1,quantile_1_99,0.0576,3.599,0.00032,42
+rev_1m,quantile_1_99,0.0154,1.1,0.271282,42
+low_vol_60d,quantile_1_99,0.0133,0.683,0.494351,42
+amihud_60d,quantile_1_99,-0.0163,-0.97,0.332246,42
+turnover_surprise,quantile_1_99,0.0114,0.918,0.358626,42
+mom_12_1,mad_5x,0.0576,3.599,0.00032,42
+rev_1m,mad_5x,0.0154,1.099,0.271589,42
+low_vol_60d,mad_5x,0.0133,0.684,0.494198,42
+amihud_60d,mad_5x,-0.0163,-0.968,0.332894,42
+turnover_surprise,mad_5x,0.0114,0.918,0.358542,42

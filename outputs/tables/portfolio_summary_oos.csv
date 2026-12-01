@@ -1,0 +1,14 @@
+strategy,portfolio_type,is_tradable,universe,exec_price,delisting_haircut,cost_per_side_bps,buffer_hold_pct,gross_cagr_pct,gross_sharpe_rf,net_cagr_pct,ann_vol_pct,net_sharpe_rf,net_sharpe_raw,sortino_rf,max_drawdown_pct,calmar,avg_one_way_turnover_pct,avg_two_way_turnover_pct,avg_n_holdings,active_cagr_vs_index_pct,info_ratio_vs_index,active_cagr_vs_ew_pct,info_ratio_vs_ew,active_cagr_vs_ew_net_pct,info_ratio_vs_ew_net,breakeven_vs_index_bps,breakeven_vs_ew_bps,n_months
+mom_12_1,Q5_long_only,True,nifty500,next_open,0.0,20.0,,-1.2,-0.25,-2.4,20.24,-0.311,-0.022,-0.415,-26.61,-0.09,25.37,50.74,96.9,0.79,0.178,-0.48,-0.009,-0.29,0.021,50.3,19.0,26
+mom_12_1 (Q5-Q1 LS),Q5_minus_Q1_diagnostic,False,nifty500,next_open,0.0,20.0,,4.5,0.41,1.92,12.62,0.213,0.213,0.295,-8.66,0.222,52.23,104.47,,,,,,,,,,26
+rev_1m,Q5_long_only,True,nifty500,next_open,0.0,20.0,,-1.97,-0.302,-5.7,19.82,-0.497,-0.202,-0.704,-24.65,-0.231,80.39,160.79,100.0,-2.51,-0.168,-3.78,-0.719,-3.59,-0.679,11.1,1.2,26
+rev_1m (Q5-Q1 LS),Q5_minus_Q1_diagnostic,False,nifty500,next_open,0.0,20.0,,1.74,0.223,-5.68,9.77,-0.551,-0.551,-0.764,-14.48,-0.392,157.25,314.51,,,,,,,,,,26
+low_vol_60d,Q5_long_only,True,nifty500,next_open,0.0,20.0,,-1.72,-0.499,-2.96,13.44,-0.593,-0.159,-0.736,-19.45,-0.152,26.52,53.05,100.0,0.23,0.041,-1.04,-0.222,-0.85,-0.197,22.5,-7.4,26
+low_vol_60d (Q5-Q1 LS),Q5_minus_Q1_diagnostic,False,nifty500,next_open,0.0,20.0,,0.04,0.08,-2.65,15.7,-0.094,-0.094,-0.125,-19.18,-0.138,56.77,113.54,,,,,,,,,,26
+amihud_60d,Q5_long_only,True,nifty500,next_open,0.0,20.0,,-3.25,-0.36,-3.99,20.05,-0.399,-0.107,-0.557,-24.69,-0.162,15.9,31.8,100.0,-0.79,0.012,-2.07,-0.282,-1.88,-0.25,23.8,-26.1,26
+amihud_60d (Q5-Q1 LS),Q5_minus_Q1_diagnostic,False,nifty500,next_open,0.0,20.0,,-0.86,-0.014,-2.04,12.09,-0.113,-0.113,-0.175,-20.63,-0.099,24.94,49.89,,,,,,,,,,26
+turnover_surprise,Q5_long_only,True,nifty500,next_open,0.0,20.0,,-5.12,-0.513,-7.96,18.41,-0.676,-0.359,-0.809,-25.39,-0.314,62.9,125.81,98.0,-4.77,-0.442,-6.04,-0.971,-5.85,-0.941,-8.6,-21.2,26
+turnover_surprise (Q5-Q1 LS),Q5_minus_Q1_diagnostic,False,nifty500,next_open,0.0,20.0,,-0.55,-0.007,-5.95,9.89,-0.571,-0.571,-0.68,-18.43,-0.323,116.15,232.29,,,,,,,,,,26
+EW-Universe (Gross),benchmark_ew,True,nifty500,next_open,0.0,0.0,,-1.92,-0.345,-1.92,18.03,-0.345,-0.021,-0.478,-23.04,-0.083,4.08,8.16,498.5,1.27,0.273,0.0,,0.19,,194.5,,26
+EW-Universe (Net 20bps),benchmark_ew,True,nifty500,next_open,0.0,20.0,,-1.92,-0.345,-2.11,18.02,-0.356,-0.032,-0.492,-23.11,-0.091,4.08,8.16,498.5,1.08,0.245,-0.19,-7.386,0.0,,194.5,,26
+Nifty 500 PR,benchmark_index_pr,True,nifty500,next_open,0.0,0.0,,-3.19,-0.58,-3.19,14.03,-0.58,-0.163,-0.722,-17.79,-0.18,0.0,0.0,,0.0,,,,,,,,26

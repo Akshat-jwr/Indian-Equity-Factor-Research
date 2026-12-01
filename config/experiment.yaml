@@ -1,0 +1,98 @@
+# Experiment configuration (locked at end of Milestone 0 audit; strategy frozen post-Dev M4-M5)
+project_name: indian-equity-factor-research
+status: frozen_for_oos_evaluation
+
+frozen_decisions:
+  primary_validated_factor: mom_12_1
+  secondary_diagnostics:
+    - rev_1m
+    - low_vol_60d
+    - amihud_60d
+    - turnover_surprise
+  winsorize_method: quantile
+  winsorize_quantiles: [0.01, 0.99]
+  portfolio_rule_primary: q5_standard
+  portfolio_rule_ablation_frozen: q5_buffer_30
+  buffer_hold_pct: 0.30
+  exec_price: next_open
+  delisting_haircut: 0.0
+  cost_per_side_bps: 20.0
+
+# Universe selection:
+# nse-historical-membership tracks Nifty 500 (id=221) and Nifty 100 (id=219)
+# directly (Nifty 200 is not in its 41-index registry).
+primary_universe: nifty500
+sub_universes:
+  - nifty100
+benchmark_index: "Nifty 500"
+sub_benchmark_index: "Nifty 100"
+benchmark_return_type: price_return  # NSE ind_close_all daily closing index values
+
+# Data window (bounded by nse-historical-membership index freshness 2026-10-13)
+data_window:
+  start: "2020-01-01"
+  end: "2026-10-13"
+
+# Chronological split boundaries (primary nse-historical-membership pipeline)
+splits:
+  warmup_start: "2020-01-01"
+  warmup_end: "2020-12-31"
+  dev_start: "2021-01-01"
+  dev_end: "2024-06-30"
+  oos_start: "2024-07-01"
+  oos_end: "2026-10-13"
+
+# Long-horizon cross-dataset check (Nifty500_Pit_data, Milestone 6)
+cross_check_splits:
+  train_start: "2011-01-01"
+  train_end: "2018-12-31"
+  val_start: "2019-01-01"
+  val_end: "2021-12-31"
+  oos_start: "2022-01-01"
+  oos_end: "2025-12-31"
+
+# Execution & cost parameters
+execution:
+  rebalance_frequency: monthly_last_trading_day
+  exec_price: next_open
+  secondary_exec_price: next_close
+  n_quantiles: 5
+  keep_series:
+    - EQ
+    - BE
+    - BZ
+
+costs:
+  baseline_bps_per_side: 20.0
+  sweep_bps_per_side:
+    - 0.0
+    - 10.0
+    - 20.0
+    - 35.0
+    - 50.0
+
+delisting:
+  default_haircut: 0.0
+  haircut_sensitivity:
+    - 0.0
+    - -0.15
+    - -0.30
+
+metrics:
+  risk_free_rate_annual: 0.06  # 6.0% annual Indian 91d T-bill proxy
+
+inference:
+  alpha: 0.05
+  pbo_n_blocks: 8
+  synthetic_null_trials: 200
+
+seeds:
+  synthetic: 42
+  bootstrap: 42
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  references_dir: references
+  outputs_dir: outputs
+  trial_registry: outputs/trial_registry.jsonl

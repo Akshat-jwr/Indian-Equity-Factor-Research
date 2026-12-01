@@ -1,0 +1,53 @@
+# Factor mathematical contracts (Section 2.2 — locked specification)
+preprocessing:
+  winsorize_quantiles: [0.01, 0.99]
+  mad_clip_multiple: 5.0
+  min_eligible_cross_section: 20
+
+factors:
+  mom_12_1:
+    display_name: "Momentum (12-1m)"
+    category: technical
+    lookback_days: 252
+    skip_days: 21
+    min_obs: 220
+    sign: 1
+    price_basis: adj_close
+
+  rev_1m:
+    display_name: "Short-Term Reversal (1m)"
+    category: technical
+    lookback_days: 21
+    min_obs: 18
+    sign: -1
+    price_basis: adj_close
+
+  low_vol_60d:
+    display_name: "Low Volatility (60d)"
+    category: technical
+    lookback_days: 60
+    min_obs: 50
+    annualization_days: 252
+    sign: -1
+    price_basis: adj_close
+
+  amihud_60d:
+    display_name: "Amihud Illiquidity (60d)"
+    category: liquidity
+    lookback_days: 60
+    min_obs: 45
+    epsilon: 1.0e-15
+    sign: 1
+    price_basis: adj_close
+    turnover_basis: turnover_inr
+
+  turnover_surprise:
+    display_name: "Turnover Surprise (21d/231d)"
+    category: liquidity
+    short_window_days: 21
+    long_window_days: 252
+    long_gap_days: 21
+    min_short_obs: 18
+    min_long_obs: 180
+    sign: 1
+    turnover_basis: turnover_inr

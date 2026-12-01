@@ -1,0 +1,11 @@
+strategy,portfolio_type,is_tradable,universe,exec_price,delisting_haircut,cost_per_side_bps,buffer_hold_pct,gross_cagr_pct,gross_sharpe_rf,net_cagr_pct,ann_vol_pct,net_sharpe_rf,net_sharpe_raw,sortino_rf,max_drawdown_pct,calmar,avg_one_way_turnover_pct,avg_two_way_turnover_pct,avg_n_holdings,active_cagr_vs_index_pct,info_ratio_vs_index,active_cagr_vs_ew_pct,info_ratio_vs_ew,active_cagr_vs_ew_net_pct,info_ratio_vs_ew_net,breakeven_vs_index_bps,breakeven_vs_ew_bps,n_months
+mom_12_1,Q5_long_only,True,nifty500,next_open,0.0,20.0,,46.53,1.748,44.82,19.95,1.689,1.981,3.282,-18.53,2.419,25.33,50.66,97.9,21.69,1.374,10.4,0.941,10.74,0.974,310.7,156.2,42
+rev_1m,Q5_long_only,True,nifty500,next_open,0.0,20.0,,33.33,1.329,28.35,18.81,1.121,1.431,2.008,-17.43,1.626,80.9,161.8,100.1,5.21,0.448,-6.08,-0.742,-5.73,-0.7,46.1,-2.3,42
+low_vol_60d,Q5_long_only,True,nifty500,next_open,0.0,20.0,,25.4,1.44,23.78,12.32,1.332,1.806,2.474,-12.34,1.928,27.57,55.14,100.1,0.65,0.061,-10.64,-1.249,-10.3,-1.219,26.1,-115.8,42
+amihud_60d,Q5_long_only,True,nifty500,next_open,0.0,20.0,,36.21,1.585,35.15,16.9,1.54,1.886,2.994,-12.55,2.801,16.73,33.46,100.1,12.02,0.884,0.73,0.118,1.07,0.168,269.6,35.6,42
+turnover_surprise,Q5_long_only,True,nifty500,next_open,0.0,20.0,,37.47,1.568,33.75,17.79,1.411,1.739,2.764,-14.37,2.348,58.73,117.45,98.6,10.62,0.823,-0.68,-0.053,-0.33,-0.006,84.5,17.9,42
+mom_12_1,Q5_buf30,True,nifty500,next_open,0.0,20.0,0.3,46.28,1.809,45.08,19.09,1.766,2.072,3.523,-17.02,2.649,17.76,35.52,117.6,21.95,1.476,10.65,1.058,11.0,1.097,435.1,214.8,42
+rev_1m,Q5_buf30,True,nifty500,next_open,0.0,20.0,0.3,33.93,1.364,29.51,18.64,1.179,1.492,2.152,-16.6,1.777,71.49,142.98,111.6,6.38,0.544,-4.92,-0.6,-4.57,-0.556,54.7,-0.0,42
+low_vol_60d,Q5_buf30,True,nifty500,next_open,0.0,20.0,0.3,26.89,1.536,25.72,12.33,1.46,1.934,2.798,-11.6,2.217,19.64,39.28,119.5,2.59,0.335,-8.7,-1.057,-8.36,-1.026,62.2,-137.0,42
+amihud_60d,Q5_buf30,True,nifty500,next_open,0.0,20.0,0.3,38.01,1.667,37.29,16.88,1.638,1.984,3.247,-12.21,3.052,11.42,22.83,118.0,14.15,1.046,2.86,0.48,3.2,0.535,444.3,101.5,42
+turnover_surprise,Q5_buf30,True,nifty500,next_open,0.0,20.0,0.3,39.85,1.654,36.83,17.95,1.53,1.856,3.177,-12.23,3.011,46.79,93.58,114.7,13.7,1.026,2.41,0.369,2.75,0.414,122.0,38.3,42

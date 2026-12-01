@@ -1,0 +1,7 @@
+series,n_months,nse_pit_full_cagr_pct,nse_pit_yf_matched_cagr_pct,nifty500_yf_cagr_pct,missing_yf_survivorship_pct,ca_demerger_boundary_diff_pct,total_gap_pct
+mom_12_1_q5_net,58,28.04,26.81,29.37,-1.23,2.56,1.33
+rev_1m_q5_net,58,16.87,17.26,17.74,0.39,0.48,0.86
+low_vol_60d_q5_net,58,16.93,17.34,17.94,0.42,0.59,1.01
+amihud_60d_q5_net,58,22.25,23.1,24.76,0.85,1.66,2.51
+turnover_surprise_q5_net,58,18.97,17.84,21.13,-1.13,3.28,2.15
+ew_universe_gross,58,22.81,22.5,23.81,-0.31,1.31,1.0

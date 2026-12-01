@@ -1,0 +1,10 @@
+universe,strategy,is_rank_ic,oos_rank_ic,is_net_cagr_pct,oos_net_cagr_pct,is_net_sharpe_rf,oos_net_sharpe_rf,is_active_vs_ew_net_pct,oos_active_vs_ew_net_pct,is_active_vs_index_pct,oos_active_vs_index_pct,is_max_dd_pct,oos_max_dd_pct
+NIFTY 500,mom_12_1 Q5 (20bps),0.0576,0.0294,44.82,-2.4,1.689,-0.311,10.74,-0.29,21.69,0.79,-18.53,-26.61
+NIFTY 500,mom_12_1 Q5_buf30 (20bps),0.0576,0.0294,45.08,-1.53,1.766,-0.266,11.0,0.58,21.95,1.66,-17.02,-26.77
+NIFTY 500,EW-Universe (Net 20bps),,,34.08,-2.11,1.533,-0.356,0.0,0.0,10.95,1.08,-14.75,-23.11
+NIFTY 500,EW-Universe (Gross),,,34.42,-1.92,1.546,-0.345,0.34,0.19,11.29,1.27,-14.66,-23.04
+NIFTY 500,Price Return Index,,,23.13,-3.19,1.193,-0.58,,,0.0,0.0,-12.15,-17.79
+NIFTY 100,mom_12_1 Q5 (20bps),0.0564,-0.0532,36.52,-15.17,1.37,-1.164,9.28,-13.18,16.71,-10.73,-22.63,-29.95
+NIFTY 100,EW-Universe (Net 20bps),,,27.25,-1.99,1.357,-0.45,0.0,0.0,7.44,2.45,-11.34,-20.75
+NIFTY 100,EW-Universe (Gross),,,27.53,-1.83,1.371,-0.439,0.29,0.16,7.73,2.61,-11.24,-20.69
+NIFTY 100,Price Return Index,,,19.81,-4.44,0.989,-0.728,,,0.0,0.0,-11.86,-16.1

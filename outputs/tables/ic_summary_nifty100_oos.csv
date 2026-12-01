@@ -1,0 +1,6 @@
+factor,mean_pearson_ic,pearson_nw_t,mean_rank_ic,std_rank_ic,icir_annual,hit_rate_pct,nw_t_stat,nw_p_value,nw_lags,nw_t_lag3,nw_t_lag6,n_months,bh_q_value,sig_q05,sig_q10,holm_p_value
+mom_12_1,-0.0539,-1.967,-0.0532,0.1553,-1.186,34.6,-1.856,0.063448,2,-1.808,-1.771,26,0.317242,False,False,0.317242
+rev_1m,-0.014,-0.404,-0.0057,0.179,-0.11,50.0,-0.167,0.86739,2,-0.162,-0.168,26,0.86739,False,False,1.0
+low_vol_60d,0.0307,0.677,0.031,0.2338,0.459,53.8,0.661,0.50844,2,0.65,0.647,26,0.86739,False,False,1.0
+amihud_60d,0.0263,0.959,0.0107,0.1357,0.272,46.2,0.344,0.731149,2,0.331,0.355,26,0.86739,False,False,1.0
+turnover_surprise,0.0151,0.505,0.0182,0.1599,0.395,57.7,0.541,0.588225,2,0.55,0.693,26,0.86739,False,False,1.0

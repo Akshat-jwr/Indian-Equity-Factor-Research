@@ -1,0 +1,7 @@
+series,n_overlap_months,monthly_return_corr,nse_pit_cagr_pct,nifty500_yf_cagr_pct,cagr_diff_pct
+mom_12_1_q5_net,58,0.9934,28.04,29.37,1.33
+rev_1m_q5_net,58,0.9978,16.87,17.74,0.86
+low_vol_60d_q5_net,58,0.9975,16.93,17.94,1.01
+amihud_60d_q5_net,58,0.9926,22.25,24.76,2.51
+turnover_surprise_q5_net,58,0.9972,18.97,21.13,2.15
+ew_universe_gross,58,0.9983,22.81,23.81,1.0
